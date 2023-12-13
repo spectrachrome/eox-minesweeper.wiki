@@ -5,4 +5,6 @@
 
 Hi there! 👋
 
-This wiki serves as a reference for the configuration and usage of the IDEAS Minesweeper engine.
+`eox-minesweeper` is a geospatial variation of the classic Minesweeper game, specifically made for Earth Observation (EO) applications. The engine uses GeoTIFF data to place mines based on real-world satellite data, offering insights into geographic and environmental patterns through interactive gameplay.
+
+This wiki serves as a reference for the configuration and usage of the Minesweeper engine.
