@@ -1,0 +1,1 @@
+All relevant configuration options are to be defined in the `minesweeperOptions` object within one of the eodash brands. This document outlines the possible configuration entries, their values and descriptions in a table.
