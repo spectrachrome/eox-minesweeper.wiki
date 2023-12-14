@@ -23,7 +23,7 @@
 
 ### Player Decisions
 
-* Players can mark suspected mine locations. (_**TODO**_)
+* Players can mark suspected mine locations.
 * Include a feature to highlight GeoTIFF data points as hints if desired? (_**TODO**_)
 
 ### Transition
