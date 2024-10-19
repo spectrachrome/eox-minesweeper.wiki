@@ -23,8 +23,12 @@
 
 ### Player Decisions
 
-* Players can mark suspected mine locations.
-* Include a feature to highlight GeoTIFF data points as hints if desired? (_**TODO**_)
+* Cells can be uncovered by left click, revealing a number or mine field.
+* Suspected mine locations are "flagged" as suspicious by clicking on cells with the right mouse button.
+* Terminate the game and switch to Game-Over state if the user uncovered a cell which is a mine.
+* Or if all empty cells are uncovered and all mine fields are flagged, declare the game a victory and switch to Finished State.
+
+For the future, it could be interesting to implement a way to interact with these data points on a map to reveal more data interactively.
 
 ### Transition
 
