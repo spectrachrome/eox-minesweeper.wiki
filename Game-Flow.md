@@ -30,10 +30,6 @@
 
 For the future, it could be interesting to implement a way to interact with these data points on a map to reveal more data interactively.
 
-### Transition
-
-* Transition to ending state and show different modal contents depending on if the user has lost or won the game.
-
 ## 3. Game-Over State
 
 ### Display
